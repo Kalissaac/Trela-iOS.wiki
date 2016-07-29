@@ -1,1 +1,1 @@
-## Copyright 2016 Kalissaac Corp. All rights reserved.
+Copyright 2016 Kalissaac Corp. All rights reserved.
