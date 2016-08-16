@@ -1,15 +1,4 @@
 Welcome to the Trela-iOS wiki! How are you?
 
 -----
-
-# Updates
-
-This is where we keep track of stuff that needs to be done for the next update 
-
-## Next Version: Beta 5.0 
-
-### Additions: 
-- [ ] 
-
-### Updates: 
-- [ ] 
+[Updates: To view the upcoming stuff in updates click here.](https://github.com/Kalissaac/Trela-iOS/wiki/Updates)
